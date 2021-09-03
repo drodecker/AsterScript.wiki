@@ -18,8 +18,7 @@ read=system,call,log,verbose,command,agent,user
 write=system,call,log,verbose,command,agent,user
 deny=0.0.0.0/0.0.0.0
 permit=127.0.0.1/255.255.255.255
-```
-1. Restart asterisk once manually for those user settings to take effect.
+```1. Restart asterisk once manually for those user settings to take effect.
 
 ## Use AsterScript
   Then voilà!  Just open the page http://10.1.1.17/core_reload.php and click the button to perform an asterisk reload.
