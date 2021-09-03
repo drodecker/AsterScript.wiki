@@ -1,4 +1,4 @@
-Welcome to the AsterScript wiki!
+# AsterScript - The browser php script to reload Asterisk
 
 Vicidial doesn't provide a command line interface to Asterisk, so we're left wanting.
 
@@ -8,9 +8,9 @@ Issuing a core reload instantly works to refresh the asterisk settings.
 
 Switching a users phone from one server to another sometimes doesn't work right away.  Vicidial seems to need more motivation to reload the asterisk phone system scripts.  This is typically accomplished from the asterisk command line interface by writing core reload, however that requires an SSH connection and to download putty.  For this purpose, there is a quick webpage that you can use: **core_reload.php**
 
-Installation steps:
-  Place [core_reload.php](https://github.com/drodecker/AsterScript/blob/main/core_reload.php) in the respective web folder; e.g.: under /srv/www/htdocs
-  Modify /etc/asterisk/manager.conf to have the following lines:
+Installatio## n steps:
+1. Place [core_reload.php](https://github.com/drodecker/AsterScript/blob/main/core_reload.php) in the respective web folder; e.g.: under /srv/www/htdocs
+1. Modify /etc/asterisk/manager.conf to have the following lines:
 
 ```
 [reloaduser]
