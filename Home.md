@@ -22,7 +22,7 @@ permit=127.0.0.1/255.255.255.255
 1. Restart asterisk once manually for those user settings to take effect.
 
 ## Use AsterScript
-  Then woa-la: you can just open the page http://10.1.1.17/core_reload.php or click the button to reload.
+  Then voilà!  Just open the page http://10.1.1.17/core_reload.php and click the button to perform an asterisk reload.
 
 ### When it succeeds, it should look like this:
 
