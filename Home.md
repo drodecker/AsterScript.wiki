@@ -25,4 +25,5 @@ permit=127.0.0.1/255.255.255.255
   Then woa-la: you can just open the page http://10.1.1.17/core_reload.php or click the button to reload.
 
 When it succeeds, it should look like this:
+
 ![AsterScript core reload via AMI command](https://lh3.googleusercontent.com/pw/AM-JKLV19OinNonVZnuBi3-17O3NrF1zXS8aaY48p-F4M6IFLzRfC1KQfCZKWC_P-mrUgTld-cCT52TQbXJBHR1-p3fwM4BwfhuCLyYZqbgP-hNDkbsoLB1DsNV00XvVwMQIErr_S_b-rEQwwI-417oVyQRodQ=w546-h681-no)
