@@ -10,7 +10,7 @@ Switching a users phone from one server to another sometimes doesn't work right 
 
 ## Installation steps:
 1. Place [core_reload.php](https://github.com/drodecker/AsterScript/blob/main/core_reload.php) in the respective web folder; e.g.: under /srv/www/htdocs
-1. Modify /etc/asterisk/manager.conf to have the following lines:
+2. Modify /etc/asterisk/manager.conf to have the following lines:
 ```
 [reloaduser]
 secret=resudaoler
@@ -18,7 +18,8 @@ read=system,call,log,verbose,command,agent,user
 write=system,call,log,verbose,command,agent,user
 deny=0.0.0.0/0.0.0.0
 permit=127.0.0.1/255.255.255.255
-```1. Restart asterisk once manually for those user settings to take effect.
+```
+3. Restart asterisk once manually for those user settings to take effect.
 
 ## Use AsterScript
   Then voilà!  Just open the page http://10.1.1.17/core_reload.php and click the button to perform an asterisk reload.
